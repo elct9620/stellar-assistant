@@ -166,7 +166,7 @@ GEM
     fiber-storage (1.0.1)
     formatador (1.2.3)
       reline
-    google-apis-core (1.4.4)
+    google-apis-core (1.4.7)
       addressable (~> 2.9)
       faraday (~> 2.13)
       faraday-follow_redirects (~> 0.3)
@@ -175,7 +175,7 @@ GEM
       multi_json (~> 1.21, >= 1.21.2)
       representable (~> 3.3, >= 3.3.1)
       retriable (>= 3.1, < 6.0)
-    google-apis-sheets_v4 (0.52.0)
+    google-apis-sheets_v4 (0.53.0)
       google-apis-core (>= 0.15.0, < 2.a)
     google-cloud-env (2.4.3)
       base64 (~> 0.2)
@@ -457,7 +457,7 @@ DEPENDENCIES
   dry-types (~> 1.9)
   faraday (= 2.15.1)
   feedjira
-  google-apis-sheets_v4 (~> 0.52.0)
+  google-apis-sheets_v4 (~> 0.53.0)
   googleauth
   guard-puma (~> 0.10)
   hanami (~> 2.3)
